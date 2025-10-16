@@ -1,0 +1,53 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #111827;
+  color: #d1d5db;
+}
+
+#home {
+  position: relative;
+  background-image: url("images/bg-home.jpg"); /* ganti sesuai path gambar kamu */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* hitam dengan transparansi 60% */
+  z-index: 1;
+}
+
+#home .container {
+  position: relative;
+  z-index: 2; /* supaya teks di atas overlay */
+}
+
+/* Aktif di desktop */
+nav a.active {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+/* Aktif di mobile */
+#mobile-menu a.active {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.progress-bar-fill {
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+}
+
+.section {
+  min-height: 100vh;
+  padding-top: 80px; /* offset untuk header fixed */
+}
+
+nav a.active,
+#mobile-menu a.active {
+  color: #38bdf8;
+  font-weight: bold;
+}
